@@ -1,0 +1,14 @@
+name = "family-album-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[[ d1_databases ]]
+binding = "DB"
+database_name = "family-album-db"
+database_id = "" # Will be filled after creating the database
+
+# Secrets to set via wrangler (not in this file):
+# wrangler secret put JWT_SECRET
+# wrangler secret put CLOUDINARY_CLOUD_NAME
+# wrangler secret put CLOUDINARY_API_KEY
+# wrangler secret put CLOUDINARY_API_SECRET

@@ -1,0 +1,7 @@
+# Local development environment variables
+# Copy this file to .dev.vars and fill in your actual values
+
+JWT_SECRET=your-super-secret-jwt-key-minimum-32-characters-long
+CLOUDINARY_CLOUD_NAME=your-cloudinary-cloud-name
+CLOUDINARY_API_KEY=your-cloudinary-api-key
+CLOUDINARY_API_SECRET=your-cloudinary-api-secret
